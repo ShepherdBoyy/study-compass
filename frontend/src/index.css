@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: 1rem; /* Adjust width */
+  height: 1rem; /* Adjust height */
+}

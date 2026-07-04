@@ -1,0 +1,181 @@
+/* Base container */
+.container {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  margin-top: 100px;
+  width: 90%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+/* Header section */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.text {
+  color: #4c00b4;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+}
+
+.underline {
+  width: 50px;
+  height: 4px;
+  background: #4c00b4;
+  border-radius: 4px;
+}
+
+/* Input fields */
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 15px;
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  box-shadow: inset 0 1px 5px rgba(0, 0, 0, 0.05);
+}
+
+.input img {
+  width: 24px;
+  height: 24px;
+  margin-right: 15px;
+}
+
+.input input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  color: #555;
+}
+
+.input input:focus {
+  outline: none;
+}
+
+/* Forgot password link */
+.forgot-password {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #999;
+}
+
+.forgot-password span {
+  color: #4c00b4;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.forgot-password span:hover {
+  text-decoration: underline;
+}
+
+/* Submit buttons */
+.submit-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 15px;
+  color: #fff;
+  background: linear-gradient(135deg, #6b00d6, #8c00ff);
+  border-radius: 50px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.submit:hover {
+  background: linear-gradient(135deg, #8c00ff, #6b00d6);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.submit.gray {
+  background-color: #e0e0e0;
+  color: #777;
+}
+
+.submit.gray:hover {
+  background-color: #d3d3d3;
+  box-shadow: none;
+}
+
+/* Switch action buttons */
+.switch-action {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.switch-action-btn {
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 30px;
+  transition: background-color 0.3s ease;
+  color: #4c00b4;
+}
+
+.switch-action-btn:hover {
+  background-color: #4c00b4;
+  color: white;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .container {
+    margin-top: 50px;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .input {
+    padding: 12px;
+  }
+
+  .submit {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .switch-action-btn {
+    font-size: 14px;
+  }
+}
