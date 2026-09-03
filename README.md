@@ -1,3 +1,5 @@
+<div align="center">
+
 # Study Compass
 
 An AI-powered web app that evaluates your study habits and gives personalized recommendations to help you build a more effective study routine.
@@ -5,6 +7,8 @@ An AI-powered web app that evaluates your study habits and gives personalized re
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-black?logo=flask&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+
+</div>
 
 ## Preview
 
