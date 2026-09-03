@@ -18,32 +18,32 @@ The survey captured students' study habits, environment, sleep patterns, and dis
 
 ## Column Reference
 
-| Column                          | Description                                               |
-| ------------------------------- | --------------------------------------------------------- |
-| `age`                           | Respondent's age range                                    |
-| `gender`                        | Respondent's gender                                       |
-| `yearLevel`                     | Year level in college                                     |
-| `workingStatus`                 | Whether the student is currently working                  |
-| `studyHours` _(1st occurrence)_ | Hours the student currently spends studying               |
-| `scheduleConsistency`           | Consistency of the student's study schedule               |
-| `examReview`                    | Frequency of reviewing notes/materials for exams          |
-| `dailyActivitiesBalance`        | How well the student balances study with daily activities |
-| `activitiesInterfere`           | How often other activities interfere with study time      |
-| `allocateTime`                  | Whether the student allocates sufficient time to study    |
-| `gwa`                           | General weighted average (academic performance)           |
-| `gwaSatisfaction`               | Student's satisfaction with their GWA                     |
-| `academicGoals`                 | Whether the student sets academic goals                   |
-| `studyArea`                     | Typical location where the student studies                |
-| `environmentFocused`            | Whether the study environment is free from distractions   |
-| `environmentComfortable`        | Comfort level of the study environment                    |
-| `studyEnvironmentQuiet`         | Quietness of the study environment                        |
-| `preferredStudyTime`            | Time of day the student prefers to study                  |
-| `studyHours` _(2nd occurrence)_ | Student's recommended/ideal study hours                   |
-| `consistentSleep`               | Consistency of the student's sleep schedule               |
-| `wellRested`                    | Whether the student feels well-rested                     |
-| `digitalDistraction`            | Frequency of digital distractions while studying          |
-| `distractionTimeSpend`          | Time spent on distractions during study sessions          |
-| `effectiveLimitDistractions`    | Whether the student effectively limits distractions       |
+| Column                       | Description                                               |
+| ---------------------------- | --------------------------------------------------------- |
+| `age`                        | Respondent's age range                                    |
+| `gender`                     | Respondent's gender                                       |
+| `yearLevel`                  | Year level in college                                     |
+| `workingStatus`              | Whether the student is currently working                  |
+| `studyHours`                 | Hours the student currently spends studying               |
+| `scheduleConsistency`        | Consistency of the student's study schedule               |
+| `examReview`                 | Frequency of reviewing notes/materials for exams          |
+| `dailyActivitiesBalance`     | How well the student balances study with daily activities |
+| `activitiesInterfere`        | How often other activities interfere with study time      |
+| `allocateTime`               | Whether the student allocates sufficient time to study    |
+| `gwa`                        | General weighted average (academic performance)           |
+| `gwaSatisfaction`            | Student's satisfaction with their GWA                     |
+| `academicGoals`              | Whether the student sets academic goals                   |
+| `studyArea`                  | Typical location where the student studies                |
+| `environmentFocused`         | Whether the study environment is free from distractions   |
+| `environmentComfortable`     | Comfort level of the study environment                    |
+| `studyEnvironmentQuiet`      | Quietness of the study environment                        |
+| `preferredStudyTime`         | Time of day the student prefers to study                  |
+| `studyHours`                 | Student's recommended/ideal study hours                   |
+| `consistentSleep`            | Consistency of the student's sleep schedule               |
+| `wellRested`                 | Whether the student feels well-rested                     |
+| `digitalDistraction`         | Frequency of digital distractions while studying          |
+| `distractionTimeSpend`       | Time spent on distractions during study sessions          |
+| `effectiveLimitDistractions` | Whether the student effectively limits distractions       |
 
 ## License
 
